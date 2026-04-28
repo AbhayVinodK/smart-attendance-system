@@ -1,8 +1,8 @@
-# 📸 Smart Attendance System
+#  Smart Attendance System
 
 An AI-powered facial recognition attendance system using OpenCV for face detection and FaceNet for face embeddings.
 
-## ✨ Features
+##  Features
 
 - **Face Detection**: OpenCV Haar Cascades
 - **Face Recognition**: FaceNet 128D embeddings
@@ -11,7 +11,7 @@ An AI-powered facial recognition attendance system using OpenCV for face detecti
 - **UI**: Clean Streamlit interface
 - **Export**: CSV/JSON attendance reports
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Clone repository
